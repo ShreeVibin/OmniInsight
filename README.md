@@ -89,6 +89,28 @@ The dataset contains information about:
 - Shipping modes
 - Geographical regions and states
 
+
+## Dataset Source and Download
+
+This project uses the Sample Superstore dataset, provided by Tableau for educational and analytical purposes.
+
+**Official dataset source:**  
+https://public.tableau.com/app/learn/sample-data
+
+### Setup Instructions
+
+1. Open the Tableau sample-data page.
+2. Find and download the Superstore dataset in CSV format.
+3. If the downloaded file has a different name, rename it to `superstore.csv`.
+4. Place the file inside the project's `data/raw/` folder.
+
+The expected file path is:
+
+`data/raw/superstore.csv`
+
+**Note:** The raw and processed datasets are excluded from this GitHub repository through `.gitignore`. Download the original dataset separately before running the project.
+
+
 ## 6. Project Workflow
 
 ### Phase 1: Data Loading and Exploration
