@@ -172,6 +172,22 @@ Developed four interactive dashboard pages.
 - Product-level performance table
 - Category slicer
 
+
+## 6. Dashboard Preview
+
+### Sales Dashboard
+![Sales Dashboard](docs/screenshots/sales_dashboard.png)
+
+### Shipping Analysis
+![Shipping Analysis](docs/screenshots/shipping_dashboard.png)
+
+### Customer Analysis
+![Customer Analysis](docs/screenshots/customer_dashboard.png)
+
+### Product Analysis
+![Product Analysis](docs/screenshots/product_dashboard.png)
+
+
 ## 7. Key Business Findings
 
 ### Overall Business Performance
