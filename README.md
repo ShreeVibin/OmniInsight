@@ -228,6 +228,18 @@ Developed four interactive dashboard pages.
 
 ## 8. How to Run the Project
 
+
+### Install Python Dependencies
+
+Make sure Python 3 is installed.
+
+From the project root directory, run:
+
+```bash
+py -m pip install -r requirements.txt
+```
+
+
 ### Prerequisites
 
 Install the following:
@@ -243,6 +255,31 @@ Open the terminal in the project root directory and run:
 ```powershell
 py -m pip install pandas sqlalchemy
 ```
+
+### Run the Project
+
+Run these commands from the project root directory.
+
+**1. Prepare the cleaned dataset**
+
+```bash
+py src/prepare_data.py
+```
+
+**2. Run exploratory data analysis**
+
+```bash
+py src/eda.py
+```
+
+**3. Load data into the SQLite database**
+
+```bash
+py sql/load_data.py
+```
+
+The cleaned dataset will be saved in `data/processed/`, and the SQLite database will be created in `sql/`.
+
 
 ### Run the Python Scripts
 
